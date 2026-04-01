@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pymupdf
+pytesseract
+pillow
+whisper
+langchain
+openai
+faiss-cpu
+youtube-transcript-api

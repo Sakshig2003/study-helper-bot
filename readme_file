@@ -1,0 +1,72 @@
+# 📚 AI Study Helper Bot
+
+An intelligent AI-powered learning assistant that can process multiple types of content (PDF, images, audio), generate summaries, extract key topics, create quizzes, and provide interactive Q&A support.
+
+---
+
+## 🚀 Features
+
+- 📄 **Multi-format Input Support**
+  - PDF files
+  - Images (OCR)
+  - Audio (Speech-to-text)
+
+- 🧠 **AI-Powered Processing**
+  - Automatic content summarization
+  - Key topic extraction
+  - Concept understanding
+
+- 📝 **Quiz Generation**
+  - Generates MCQs from content
+  - Helps in self-assessment
+
+- 💬 **Interactive Chatbot**
+  - Ask questions based on uploaded content
+  - Get instant explanations
+
+- 🔍 **Error Handling**
+  - Handles unsupported files
+  - Backend/frontend failure detection
+
+---
+
+
+---
+
+## ⚙️ Technologies Used
+
+- Python
+- FastAPI (Backend)
+- Streamlit (Frontend)
+- LangChain
+- OpenAI API
+- PyMuPDF (PDF processing)
+- Tesseract OCR (Image processing)
+- Whisper (Audio processing)
+
+---
+
+## 🛠️ Installation & Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/your-username/study-helper-bot.git
+cd study-helper-bot
+
+
+python -m venv venv
+venv\Scripts\activate
+
+pip install -r backend/requirements.txt
+pip install streamlit
+
+setx OPENAI_API_KEY "your_api_key_here"
+
+cd backend
+python -m uvicorn app:app --reload
+
+cd frontend
+streamlit run app.py
+
+http://localhost:8501
